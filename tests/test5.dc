@@ -1,0 +1,8 @@
+[Token type: TokenType.INTDEC; lexeme: ia; name: a]
+[Token type: TokenType.VARREF; lexeme: a]
+[Token type: TokenType.ASSIGN; lexeme: =]
+[Token type: TokenType.INTLIT; lexeme: 5; intval: 5]
+[Token type: TokenType.PRINT; lexeme: pa; name: a]
+[Token type: TokenType.TYPE; lexeme: i]
+[Token type: TokenType.TYPE; lexeme: i]
+[Token type: TokenType.EOF; lexeme: ]
